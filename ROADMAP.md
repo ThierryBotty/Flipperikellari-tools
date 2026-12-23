@@ -10,10 +10,6 @@ The project focuses on reliable collection, recoverable storage and
 reproducible analysis. It does not attempt to infer actual playing skill from
 selected leaderboard entries.
 
-The repository is also intended to provide reusable components for possible
-integration with the Flipperikellari website. Which features should be
-integrated will be decided with the website owner.
-
 ## Current capabilities
 
 ### Collection and storage
@@ -67,30 +63,16 @@ not infer an achievement date from the first snapshot in which a score appears.
 - Make failures actionable and avoid reporting success after incomplete work.
 - Keep source snapshots recoverable and database rebuilds non-destructive.
 
-### 2. Prepare selected functionality for website integration
-
-The website integration is a future collaboration with the website owner,
-not a commitment to embed the entire command-line application.
-
-- Identify which outputs or features would be useful to website visitors.
-- Prefer reusable collection, validation and analysis functions over
-  duplicating business logic in website-specific code.
-- Keep data collection separate from presentation and web request handling.
-- Avoid running a full scrape as part of an ordinary page request.
-- Define data freshness, update scheduling, privacy and access rules before
-  exposing player-level historical data.
-- Choose an integration interface only after the useful features and the
-  website's existing architecture are understood.
-
-The standalone command-line tools should remain usable independently.
-
-### 3. Improve competitive-history analysis
+### 2. Improve competitive-history analysis
 
 Potential improvements should use the existing snapshot data and disclose
 their selection rules, observation periods and sample sizes.
 
 Any new metric must be reproducible from the underlying records. Do not
 combine unrelated measurements into an unexplained composite score.
+
+The repository should remain focused on a coherent, documented set of
+standalone tools.
 
 ## Out of scope
 
