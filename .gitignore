@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables and local configuration
+.env
+config.json
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Collected data and generated reports
+snapshots/
+*.csv
+machine_registry.csv
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# Local-only work
+private/
