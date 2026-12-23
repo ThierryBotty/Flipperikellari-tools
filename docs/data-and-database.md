@@ -2,11 +2,12 @@
 
 ## Data files
 
-The scraper retrieves publicly reachable leaderboard pages. It identifies
-itself with a project user-agent and waits between machine requests. Before
-running it regularly or redistributing collected leaderboard data, confirm
-the acceptable use and any limits with the website operator. Public
-accessibility alone does not establish permission to collect or republish data.
+The machine-score scraper identifies its requests with a project user-agent and
+waits 0.3 seconds between machine requests. The machine-discovery and overall
+leaderboard requests use separate request paths. Before running the scraper
+regularly or redistributing collected leaderboard data, confirm the acceptable
+use and any limits with the website operator. Public accessibility alone does
+not establish permission to collect or republish data.
 
 The collection pipeline creates these files in the project root:
 
